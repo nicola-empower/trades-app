@@ -1,6 +1,7 @@
 # TradePro - Intelligent Field Service Management
 
-![TradePro Banner](https://via.placeholder.com/1200x400?text=TradePro+Intelligent+Field+Service+Management)
+<img width="2780" height="1994" alt="image" src="https://github.com/user-attachments/assets/5e576e63-ba49-439c-821d-e1bb4b83b1cd" />
+
 
 **TradePro** is a modern, AI-powered web application designed to streamline operations for independent tradespeople. It combines robust scheduling, automated invoicing and intelligent route planning into a single, mobile-responsive dashboard.
 
